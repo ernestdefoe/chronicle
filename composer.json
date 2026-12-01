@@ -49,7 +49,12 @@
                 "name": "fas fa-stream",
                 "backgroundColor": "#0e7490",
                 "color": "#fff"
-            }
+            },
+            "optional-dependencies": [
+                "flarum/likes",
+                "fof/best-answer",
+                "fof/badges"
+            ]
         }
     },
     "require-dev": {
