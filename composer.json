@@ -33,12 +33,13 @@
     },
     "autoload": {
         "psr-4": {
-            "Ernestdefoe\\Chronicle\\": "src/"
-        }
+            "ErnestDefoe\\Chronicle\\": "src/"
+        },
+        "files": ["compat.php"]
     },
     "autoload-dev": {
         "psr-4": {
-            "Ernestdefoe\\Chronicle\\Tests\\": "tests/"
+            "ErnestDefoe\\Chronicle\\Tests\\": "tests/"
         }
     },
     "extra": {

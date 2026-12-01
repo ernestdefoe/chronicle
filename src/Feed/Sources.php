@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Chronicle\Feed;
+namespace ErnestDefoe\Chronicle\Feed;
 
 use Flarum\Extension\ExtensionManager;
 use Flarum\Settings\SettingsRepositoryInterface;

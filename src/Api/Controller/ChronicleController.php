@@ -1,9 +1,9 @@
 <?php
 
-namespace Ernestdefoe\Chronicle\Api\Controller;
+namespace ErnestDefoe\Chronicle\Api\Controller;
 
 use Carbon\Carbon;
-use Ernestdefoe\Chronicle\Feed\Chronicle;
+use ErnestDefoe\Chronicle\Feed\Chronicle;
 use Flarum\Http\RequestUtil;
 use Flarum\User\Exception\PermissionDeniedException;
 use Flarum\User\User;

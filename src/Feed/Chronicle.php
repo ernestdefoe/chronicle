@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Chronicle\Feed;
+namespace ErnestDefoe\Chronicle\Feed;
 
 use Carbon\Carbon;
 use Flarum\Discussion\Discussion;

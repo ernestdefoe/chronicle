@@ -1,6 +1,6 @@
 <?php
 
-namespace Ernestdefoe\Chronicle\Feed;
+namespace ErnestDefoe\Chronicle\Feed;
 
 use DOMDocument;
 use DOMElement;

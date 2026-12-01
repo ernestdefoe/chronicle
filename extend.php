@@ -1,6 +1,6 @@
 <?php
 
-use Ernestdefoe\Chronicle\Api\Controller\ChronicleController;
+use ErnestDefoe\Chronicle\Api\Controller\ChronicleController;
 use Flarum\Api\Resource\ForumResource;
 use Flarum\Api\Schema\Attribute;
 use Flarum\Extend;
